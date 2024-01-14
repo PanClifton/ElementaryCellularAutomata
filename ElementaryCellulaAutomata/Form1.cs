@@ -28,18 +28,9 @@ namespace ElementaryCellulaAutomata
 
         private List<Cell[]> GeneratGenarations(RuleSet ruleSet, int numberOFGenerations, int length)
         {
-            Cell[] firstGeneration;
-            if (cbFirstGenerationType.Text == GenerationType.Random.ToString())
-            {
-                firstGeneration = _nextGenerationCreator.GenerateFirstRandomGeneration(length);                
-            }
-            else
-            {
-                firstGeneration = _nextGenerationCreator.GenerateFirstGeneration(length);
-            }
             var generations = new List<Cell[]>
             {
-               firstGeneration
+               GetFirstGeneration(length)
             };
             for (int i = 0; i < numberOFGenerations; i++)
             {
@@ -47,6 +38,21 @@ namespace ElementaryCellulaAutomata
                 generations.Add(_nextGenerationCreator.CreateGeneration(ruleSet, lastGeneration));
             }
             return generations;
+        }
+
+        private Cell[] GetFirstGeneration(int length)
+        {
+            Cell[] firstGeneration;
+            if (cbFirstGenerationType.Text == GenerationType.Random.ToString())
+            {
+                firstGeneration = _nextGenerationCreator.GenerateFirstRandomGeneration(length);
+            }
+            else
+            {
+                firstGeneration = _nextGenerationCreator.GenerateFirstGeneration(length);
+            }
+
+            return firstGeneration;
         }
 
         private void Draw(List<Cell[]> generations)

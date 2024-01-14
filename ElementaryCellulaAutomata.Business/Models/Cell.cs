@@ -19,10 +19,9 @@ namespace ElementaryCellulaAutomata.Models
             return new Cell(state);
         }
 
-
-        public static Cell InitRandom()
+        public static Cell InitRandom(int onStateLikelihood = 50)
         {
-            if (new Random().Next(0, 100) < 50)
+            if (new Random().Next(0, 100) < onStateLikelihood)
             {
                 return new Cell(1);
             }

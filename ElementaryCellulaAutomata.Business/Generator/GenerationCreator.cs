@@ -27,11 +27,11 @@ namespace ElementaryCellulaAutomata.Business.Generator
 
         public Cell[] GenerateFirstRandomGeneration(int _neighborhoodLengh)
         {
-            var generation = new Cell[_neighborhoodLengh];           
+            var generation = new Cell[_neighborhoodLengh];
 
             for (int i = 0; i < generation.Length; i++)
             {
-                generation[i] = Cell.InitRandom();
+                generation[i] = Cell.InitRandom(onStateLikelihood: 20);
             }
 
             return generation;
