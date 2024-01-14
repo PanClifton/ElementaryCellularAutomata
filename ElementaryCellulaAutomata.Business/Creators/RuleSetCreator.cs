@@ -12,7 +12,7 @@ namespace ElementaryCellulaAutomata.Business.Creators
     {
         public RuleSet CreateRulset(int ruleNumber)
         {
-            var value = DecimalToBinary(ruleNumber);
+            var value = ToBinaryString(ruleNumber);
             var rules = new int[value.Length];
             for (int i = 0; i < value.Length; i++)
             {
@@ -22,7 +22,7 @@ namespace ElementaryCellulaAutomata.Business.Creators
 
         }
 
-        private string DecimalToBinary(int decimalNumber)
+        private string ToBinaryString(int decimalNumber)
         {
             int desiredLength = 8;
             if (decimalNumber == 0)
