@@ -8,12 +8,11 @@ using System.Threading.Tasks;
 namespace ElementaryCellulaAutomata.Tests.Creators
 {
     public class RuleSetCreatorTests
-    {
-        private readonly RuleSetCreator _subjectUnderTest = new RuleSetCreator();
+    {        
         [Fact]
         public void CreateRulset_ShouldCreate()
         {
-            var result = _subjectUnderTest.CreateRulset(5);
+            var result = RuleSetCreator.CreateRulset(1);
         }
     }
 }

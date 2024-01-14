@@ -9,9 +9,9 @@ using System.Threading.Tasks;
 
 namespace ElementaryCellulaAutomata.Business.Creators
 {
-    public class RuleSetCreator
+    public static class RuleSetCreator
     {
-        public RuleSet CreateRulset(int ruleNumber)
+        public static RuleSet CreateRulset(int ruleNumber)
         {
             var value = ruleNumber.ToBinaryNumberString();
             var rules = new int[value.Length];

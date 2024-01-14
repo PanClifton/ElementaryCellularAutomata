@@ -1,13 +1,19 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using ElementaryCellulaAutomata.Business.Extensions;
+using FluentAssertions;
 
 namespace ElementaryCellulaAutomata.Tests.Extensions
 {
-    internal class IntegerExtensionsTests
+    public class IntegerExtensionsTests
     {
+        [Theory]
+        [InlineData(0, "00000000")]
+        public void ToBinaryNumberString_WHenCalled_ShouldReturnExcpected(int value, string expected)
+        {
+            // act
+            var result = value.ToBinaryNumberString();
 
+            // assert
+            result.Should().Be(expected);
+        }
     }
 }

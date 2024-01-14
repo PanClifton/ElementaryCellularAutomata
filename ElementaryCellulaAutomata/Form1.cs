@@ -8,10 +8,8 @@ namespace ElementaryCellulaAutomata
 {
     public partial class Form1 : Form
     {
-        private const int NeighborhoodLengh = 100;
-        private const int NumberOfGenerations = 100;
         private readonly NextGenerationCreator _nextGenerationCreator = new();
-        private readonly RuleSetCreator _ruleSetCreator = new RuleSetCreator();
+
         public Form1()
         {
             InitializeComponent();
@@ -22,11 +20,11 @@ namespace ElementaryCellulaAutomata
             ClearPanel();
             var numberOfGeberaions = int.Parse(tbGenerations.Text);
             var length = int.Parse(tbLenght.Text);
-            var ruleNmber= int.Parse(tbRule.Text);
-            var rulset = _ruleSetCreator.CreateRulset(ruleNmber);
+            var ruleNmber = int.Parse(tbRule.Text);
+            var rulset = RuleSetCreator.CreateRulset(ruleNmber);
             var firstGeneration = GeneratGenarations(rulset, numberOfGeberaions, length);
             Draw(firstGeneration);
-        }      
+        }
 
         private List<Cell[]> GeneratGenarations(RuleSet ruleSet, int numberOFGenerations, int length)
         {

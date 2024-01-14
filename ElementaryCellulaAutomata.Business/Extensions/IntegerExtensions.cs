@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace ElementaryCellulaAutomata.Business.Extensions
+﻿namespace ElementaryCellulaAutomata.Business.Extensions
 {
     internal static class IntegerExtensions
     {

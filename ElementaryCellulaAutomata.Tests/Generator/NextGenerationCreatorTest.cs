@@ -1,6 +1,7 @@
 ﻿
 
 
+using ElementaryCellulaAutomata.Business.Creators;
 using ElementaryCellulaAutomata.Business.Generator;
 using ElementaryCellulaAutomata.Models;
 using System.Text;
@@ -14,12 +15,12 @@ namespace ElementaryCellulaAutomata.Tests.Generator
         [Fact]
         public void Create_WhenCalled_ShouldCreate()
         {
-            var result = _subjectUndeTest.CreateGeneration(_inputGeneration);
+            var result = _subjectUndeTest.CreateGeneration(RuleSetCreator.CreateRulset(1), _inputGeneration);
         }
 
         [Fact]
         public void GenerateFirstGeneration_WhenCalled_ShouldCreate()
-        {          
+        {
             var result = _subjectUndeTest.GenerateFirstGeneration(5);
         }
 
