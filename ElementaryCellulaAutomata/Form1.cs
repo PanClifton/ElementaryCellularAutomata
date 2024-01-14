@@ -1,3 +1,4 @@
+using ElementaryCellulaAutomata.Business.Constants;
 using ElementaryCellulaAutomata.Business.Creators;
 using ElementaryCellulaAutomata.Business.Generator;
 using ElementaryCellulaAutomata.Business.Models;
@@ -28,9 +29,18 @@ namespace ElementaryCellulaAutomata
 
         private List<Cell[]> GeneratGenarations(RuleSet ruleSet, int numberOFGenerations, int length)
         {
+            Cell[] firstGeneration;
+            if (cbFirstGenerationType.Text == Constants.Generation.Type.Random)
+            {
+                firstGeneration = _nextGenerationCreator.GenerateFirstRandomGeneration(length);                
+            }
+            else
+            {
+                firstGeneration = _nextGenerationCreator.GenerateFirstGeneration(length);
+            }
             var generations = new List<Cell[]>
             {
-               _nextGenerationCreator.GenerateFirstGeneration(length)
+               firstGeneration
             };
             for (int i = 0; i < numberOFGenerations; i++)
             {
