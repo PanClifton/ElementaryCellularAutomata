@@ -1,0 +1,43 @@
+﻿using System.Drawing;
+
+namespace ElementaryCellulaAutomata.Models
+{
+    public record Cell
+    {
+        public static readonly int Height = 5;
+        public static readonly int Width = 5;
+        public int State { get; }
+        public Point Point { get; } = new Point(Width, Height);
+
+        private Cell(int state)
+        {
+            State = state;
+        }
+
+        public static Cell Init(int state)
+        {
+            return new Cell(state);
+        }
+
+
+        public static Cell InitRandom()
+        {
+            if (new Random().Next(0, 100) < 50)
+            {
+                return new Cell(1);
+            }
+
+            return new Cell(0);
+        }
+
+        public Color GetColor()
+        {
+            if (State == 0)
+            {
+                return Color.White;
+            }
+
+            return Color.Black;
+        }
+    }
+}
