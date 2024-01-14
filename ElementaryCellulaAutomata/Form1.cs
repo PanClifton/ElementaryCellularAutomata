@@ -8,7 +8,7 @@ namespace ElementaryCellulaAutomata
 {
     public partial class Form1 : Form
     {
-        private readonly NextGenerationCreator _nextGenerationCreator = new();
+        private readonly GenerationCreator _nextGenerationCreator = new();
 
         public Form1()
         {

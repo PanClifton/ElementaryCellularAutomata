@@ -8,9 +8,9 @@ using System.Text;
 
 namespace ElementaryCellulaAutomata.Tests.Generator
 {
-    public class NextGenerationCreatorTest
+    public class GenerationCreatorTests
     {
-        private readonly NextGenerationCreator _subjectUndeTest = new();
+        private readonly GenerationCreator _subjectUndeTest = new();
 
         [Fact]
         public void Create_WhenCalled_ShouldCreate()

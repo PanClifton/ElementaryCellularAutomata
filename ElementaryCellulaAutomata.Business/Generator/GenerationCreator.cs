@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace ElementaryCellulaAutomata.Business.Generator
 {
-    public class NextGenerationCreator
+    public class GenerationCreator
     {
 
         public Cell[] CreateGeneration(RuleSet ruleSet, Cell[] cells)
