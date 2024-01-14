@@ -64,7 +64,7 @@ namespace ElementaryCellulaAutomata
             tbGenerations.Name = "tbGenerations";
             tbGenerations.Size = new Size(100, 23);
             tbGenerations.TabIndex = 2;
-            tbGenerations.Text = "100";
+            tbGenerations.Text = "600";
             // 
             // tbLenght
             // 
@@ -72,7 +72,7 @@ namespace ElementaryCellulaAutomata
             tbLenght.Name = "tbLenght";
             tbLenght.Size = new Size(100, 23);
             tbLenght.TabIndex = 3;
-            tbLenght.Text = "200";
+            tbLenght.Text = "800";
             // 
             // label1
             // 

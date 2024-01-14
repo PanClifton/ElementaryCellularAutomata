@@ -31,7 +31,7 @@ namespace ElementaryCellulaAutomata.Business.Generator
 
             for (int i = 0; i < generation.Length; i++)
             {
-                generation[i] = Cell.InitRandom(onStateLikelihood: 20);
+                generation[i] = Cell.InitRandom(onStateLikelihood: 1);
             }
 
             return generation;
