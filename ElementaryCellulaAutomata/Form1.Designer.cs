@@ -52,7 +52,7 @@
             // 
             panelOutcome.Location = new Point(12, 41);
             panelOutcome.Name = "panelOutcome";
-            panelOutcome.Size = new Size(960, 508);
+            panelOutcome.Size = new Size(1239, 638);
             panelOutcome.TabIndex = 1;
             // 
             // tbGenerations
@@ -104,13 +104,13 @@
             tbRule.Name = "tbRule";
             tbRule.Size = new Size(52, 23);
             tbRule.TabIndex = 6;
-            tbRule.Text = "101";            
+            tbRule.Text = "101";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(984, 561);
+            ClientSize = new Size(1252, 691);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(tbRule);

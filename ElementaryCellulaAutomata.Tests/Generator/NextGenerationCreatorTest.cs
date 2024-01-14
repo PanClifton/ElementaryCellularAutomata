@@ -22,15 +22,7 @@ namespace ElementaryCellulaAutomata.Tests.Generator
         public void GenerateFirstGeneration_WhenCalled_ShouldCreate()
         {
             var result = _subjectUndeTest.GenerateFirstGeneration(5);
-        }
-
-        [Fact]
-        public void Test()
-        {
-            var result = _subjectUndeTest.DecimalToBinary(1);
-
-            char test = result[2];
-        }
+        }      
 
         private static Cell[] _inputGeneration => new Cell[]
         {

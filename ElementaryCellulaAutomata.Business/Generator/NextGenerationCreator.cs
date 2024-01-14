@@ -45,28 +45,6 @@ namespace ElementaryCellulaAutomata.Business.Generator
             return generation;
         }
 
-        public string DecimalToBinary(int decimalNumber)
-        {
-            int desiredLength = 7;
-            if (decimalNumber == 0)
-            {
-                return "0".PadLeft(desiredLength, '0');
-            }
-
-            string binary = "";
-
-            while (decimalNumber > 0)
-            {
-                int remainder = decimalNumber % 2;
-                binary = remainder + binary;
-                decimalNumber /= 2;
-            }
-
-            return binary.PadLeft(desiredLength, '0');
-        }
-
-      
-
         private Cell Create(RuleSet ruleSet, Cell left, Cell me, Cell right)
         {
             if (left.State == 1 && me.State == 1 && right.State == 1) return Cell.Init(ruleSet.Value[0]);
