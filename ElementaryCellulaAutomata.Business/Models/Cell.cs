@@ -4,8 +4,8 @@ namespace ElementaryCellulaAutomata.Models
 {
     public record Cell
     {
-        public static readonly int Height = 5;
-        public static readonly int Width = 5;
+        public static readonly int Height = 2;
+        public static readonly int Width = 2;
         public int State { get; }
         public Point Point { get; } = new Point(Width, Height);
 

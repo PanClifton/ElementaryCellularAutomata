@@ -25,6 +25,18 @@ namespace ElementaryCellulaAutomata.Business.Generator
             return nextGeneration;
         }
 
+        public Cell[] GenerateFirstRandomGeneration(int _neighborhoodLengh)
+        {
+            var generation = new Cell[_neighborhoodLengh];           
+
+            for (int i = 0; i < generation.Length; i++)
+            {
+                generation[i] = Cell.InitRandom();
+            }
+
+            return generation;
+        }
+
         public Cell[] GenerateFirstGeneration(int _neighborhoodLengh)
         {
             var generation = new Cell[_neighborhoodLengh];
