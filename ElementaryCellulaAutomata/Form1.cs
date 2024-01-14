@@ -70,7 +70,6 @@ namespace ElementaryCellulaAutomata
         {
             using Graphics graphics = panelOutcome.CreateGraphics();
             graphics.FillRectangle(new SolidBrush(Color.White), 0, 0, panelOutcome.Width, panelOutcome.Height);
-
         }
     }
 }
