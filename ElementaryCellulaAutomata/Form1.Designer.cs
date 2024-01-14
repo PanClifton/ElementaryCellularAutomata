@@ -104,8 +104,7 @@
             tbRule.Name = "tbRule";
             tbRule.Size = new Size(52, 23);
             tbRule.TabIndex = 6;
-            tbRule.Text = "100";
-            tbRule.TextChanged += textBox1_TextChanged;
+            tbRule.Text = "101";            
             // 
             // Form1
             // 

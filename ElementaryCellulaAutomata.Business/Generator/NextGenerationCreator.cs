@@ -10,19 +10,6 @@ namespace ElementaryCellulaAutomata.Business.Generator
 {
     public class NextGenerationCreator
     {
-        public Cell[] CreateGeneration(Cell[] cells)
-        {
-            var nextGeneration = new Cell[cells.Length];
-            nextGeneration[0] = Create(cells[cells.Length - 1], cells[0], cells[1]);
-            nextGeneration[cells.Length - 1] = Create(cells[cells.Length - 2], cells[cells.Length - 1], cells[0]);
-
-            for (int i = 1; i < cells.Length - 1; i++)
-            {
-                nextGeneration[i] = Create(cells[i - 1], cells[i], cells[i + 1]);
-            }
-
-            return nextGeneration;
-        }
 
         public Cell[] CreateGeneration(RuleSet ruleSet, Cell[] cells)
         {
@@ -78,18 +65,7 @@ namespace ElementaryCellulaAutomata.Business.Generator
             return binary.PadLeft(desiredLength, '0');
         }
 
-        private Cell Create(Cell left, Cell me, Cell right)
-        {
-            if (left.State == 1 && me.State == 1 && right.State == 1) return Cell.Init(0);
-            if (left.State == 1 && me.State == 1 && right.State == 0) return Cell.Init(0);
-            if (left.State == 1 && me.State == 0 && right.State == 1) return Cell.Init(1);
-            if (left.State == 1 && me.State == 0 && right.State == 0) return Cell.Init(1);
-            if (left.State == 0 && me.State == 1 && right.State == 1) return Cell.Init(1);
-            if (left.State == 0 && me.State == 1 && right.State == 0) return Cell.Init(1);
-            if (left.State == 0 && me.State == 0 && right.State == 0) return Cell.Init(0);
-            if (left.State == 0 && me.State == 0 && right.State == 1) return Cell.Init(1);
-            throw new NotImplementedException();
-        }
+      
 
         private Cell Create(RuleSet ruleSet, Cell left, Cell me, Cell right)
         {

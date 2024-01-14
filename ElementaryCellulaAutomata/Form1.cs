@@ -26,21 +26,7 @@ namespace ElementaryCellulaAutomata
             var rulset = _ruleSetCreator.CreateRulset(ruleNmber);
             var firstGeneration = GeneratGenarations(rulset, numberOfGeberaions, length);
             Draw(firstGeneration);
-        }
-
-        private List<Cell[]> GeneratGenarations(int numberOFGenerations, int length)
-        {
-            var generations = new List<Cell[]>
-            {
-               _nextGenerationCreator.GenerateFirstGeneration(length)
-            };
-            for (int i = 0; i < numberOFGenerations; i++)
-            {
-                var lastGeneration = generations.Last();
-                generations.Add(_nextGenerationCreator.CreateGeneration(lastGeneration));
-            }
-            return generations;
-        }
+        }      
 
         private List<Cell[]> GeneratGenarations(RuleSet ruleSet, int numberOFGenerations, int length)
         {
@@ -86,11 +72,6 @@ namespace ElementaryCellulaAutomata
         {
             using Graphics graphics = panelOutcome.CreateGraphics();
             graphics.FillRectangle(new SolidBrush(Color.White), 0, 0, panelOutcome.Width, panelOutcome.Height);
-
-        }
-
-        private void textBox1_TextChanged(object sender, EventArgs e)
-        {
 
         }
     }
