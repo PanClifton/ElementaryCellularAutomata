@@ -1,4 +1,4 @@
-﻿using ElementaryCellulaAutomata.Business.Constants;
+﻿using ElementaryCellulaAutomata.Business.Models;
 
 namespace ElementaryCellulaAutomata
 {
@@ -112,12 +112,12 @@ namespace ElementaryCellulaAutomata
             // cbFirstGenerationType
             // 
             cbFirstGenerationType.FormattingEnabled = true;
-            cbFirstGenerationType.Items.AddRange(new object[] { Constants.Generation.Type.MiddlePoint, Constants.Generation.Type.Random });
+            cbFirstGenerationType.Items.AddRange(new object[] { GenerationType.MiddlePoint, GenerationType.Random });
             cbFirstGenerationType.Location = new Point(90, 11);
             cbFirstGenerationType.Name = "cbFirstGenerationType";
             cbFirstGenerationType.Size = new Size(112, 23);
             cbFirstGenerationType.TabIndex = 8;
-            cbFirstGenerationType.Text = Constants.Generation.Type.Random;
+            cbFirstGenerationType.Text = GenerationType.Random.ToString();
             // 
             // Form1
             // 
