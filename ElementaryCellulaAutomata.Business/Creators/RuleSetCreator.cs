@@ -13,7 +13,7 @@ namespace ElementaryCellulaAutomata.Business.Creators
     {
         public RuleSet CreateRulset(int ruleNumber)
         {
-            var value = ruleNumber.ToBinaryString();
+            var value = ruleNumber.ToBinaryNumberString();
             var rules = new int[value.Length];
             for (int i = 0; i < value.Length; i++)
             {

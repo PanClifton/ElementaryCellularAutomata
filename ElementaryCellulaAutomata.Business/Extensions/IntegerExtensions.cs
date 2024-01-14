@@ -10,14 +10,14 @@ namespace ElementaryCellulaAutomata.Business.Extensions
     {
         const int BINARY_STRING_LENGTH = 8;
 
-        internal static string ToBinaryString(this int me)
+        internal static string ToBinaryNumberString(this int me)
         {
             if (me == 0)
             {
                 return "0".PadLeft(BINARY_STRING_LENGTH, '0');
             }
 
-            string binary = "";
+            var binary = string.Empty;
 
             while (me > 0)
             {

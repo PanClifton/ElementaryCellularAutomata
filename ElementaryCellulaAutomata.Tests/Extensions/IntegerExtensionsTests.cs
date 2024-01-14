@@ -8,5 +8,6 @@ namespace ElementaryCellulaAutomata.Tests.Extensions
 {
     internal class IntegerExtensionsTests
     {
+
     }
 }
