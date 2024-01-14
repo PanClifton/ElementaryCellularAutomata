@@ -1,4 +1,6 @@
-﻿namespace ElementaryCellulaAutomata
+﻿using ElementaryCellulaAutomata.Business.Constants;
+
+namespace ElementaryCellulaAutomata
 {
     partial class Form1
     {
@@ -36,6 +38,7 @@
             label2 = new Label();
             label3 = new Label();
             tbRule = new TextBox();
+            cbFirstGenerationType = new ComboBox();
             SuspendLayout();
             // 
             // btnDraw
@@ -57,7 +60,7 @@
             // 
             // tbGenerations
             // 
-            tbGenerations.Location = new Point(297, 12);
+            tbGenerations.Location = new Point(376, 12);
             tbGenerations.Name = "tbGenerations";
             tbGenerations.Size = new Size(100, 23);
             tbGenerations.TabIndex = 2;
@@ -65,7 +68,7 @@
             // 
             // tbLenght
             // 
-            tbLenght.Location = new Point(448, 12);
+            tbLenght.Location = new Point(527, 12);
             tbLenght.Name = "tbLenght";
             tbLenght.Size = new Size(100, 23);
             tbLenght.TabIndex = 3;
@@ -74,7 +77,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(404, 15);
+            label1.Location = new Point(483, 15);
             label1.Name = "label1";
             label1.Size = new Size(41, 15);
             label1.TabIndex = 4;
@@ -83,7 +86,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(221, 16);
+            label2.Location = new Point(300, 16);
             label2.Name = "label2";
             label2.Size = new Size(70, 15);
             label2.TabIndex = 5;
@@ -92,7 +95,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(113, 16);
+            label3.Location = new Point(209, 16);
             label3.Name = "label3";
             label3.Size = new Size(27, 15);
             label3.TabIndex = 7;
@@ -100,17 +103,28 @@
             // 
             // tbRule
             // 
-            tbRule.Location = new Point(146, 13);
+            tbRule.Location = new Point(242, 12);
             tbRule.Name = "tbRule";
             tbRule.Size = new Size(52, 23);
             tbRule.TabIndex = 6;
             tbRule.Text = "101";
+            // 
+            // cbFirstGenerationType
+            // 
+            cbFirstGenerationType.FormattingEnabled = true;
+            cbFirstGenerationType.Items.AddRange(new object[] { Constants.Generation.Type.MiddlePoint, Constants.Generation.Type.Random });
+            cbFirstGenerationType.Location = new Point(90, 11);
+            cbFirstGenerationType.Name = "cbFirstGenerationType";
+            cbFirstGenerationType.Size = new Size(112, 23);
+            cbFirstGenerationType.TabIndex = 8;
+            cbFirstGenerationType.Text = Constants.Generation.Type.Random;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1252, 691);
+            Controls.Add(cbFirstGenerationType);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(tbRule);
@@ -135,5 +149,6 @@
         private Label label2;
         private Label label3;
         private TextBox tbRule;
+        private ComboBox cbFirstGenerationType;
     }
 }
