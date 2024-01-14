@@ -7,6 +7,8 @@ namespace ElementaryCellulaAutomata.Tests.Extensions
     {
         [Theory]
         [InlineData(0, "00000000")]
+        [InlineData(1, "00000001")]
+        [InlineData(42, "00101010")]
         public void ToBinaryNumberString_WHenCalled_ShouldReturnExcpected(int value, string expected)
         {
             // act
