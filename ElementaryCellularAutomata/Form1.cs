@@ -2,6 +2,7 @@ using ElementaryCellularAutomata.Business.Creators;
 using ElementaryCellularAutomata.Business.Generator;
 using ElementaryCellularAutomata.Business.Models;
 using ElementaryCellularAutomata.Models;
+using System.Diagnostics;
 using System.Drawing;
 
 namespace ElementaryCellularAutomata
@@ -11,7 +12,7 @@ namespace ElementaryCellularAutomata
         private readonly GenerationCreator _nextGenerationCreator = new();
 
         public Form1()
-        {            
+        {
             InitializeComponent();
             ClearPanel();
         }
@@ -24,8 +25,12 @@ namespace ElementaryCellularAutomata
             var ruleNmber = int.Parse(tbRule.Text);
 
             var rulset = RuleSetCreator.CreateRulset(ruleNmber);
+            var stopper = Stopwatch.StartNew();
             var firstGeneration = GeneratGenarations(rulset, numberOfGeberaions, length);
+            stopper.Stop();
+            var stopperTwo = Stopwatch.StartNew();
             Draw(firstGeneration);
+            stopperTwo.Stop();
         }
 
         private List<Cell[]> GeneratGenarations(RuleSet ruleSet, int numberOFGenerations, int length)
@@ -59,10 +64,12 @@ namespace ElementaryCellularAutomata
 
         private void Draw(List<Cell[]> generations)
         {
+            using Graphics graphics = panelOutcome.CreateGraphics();           
+
             var positionY = 0;
             foreach (var generation in generations)
             {
-                DrawHorizontally(positionY, generation);
+                DrawHorizontally(graphics, positionY, generation);
                 positionY += Cell.Height;
 
                 if (positionY >= panelOutcome.Height)
@@ -72,9 +79,8 @@ namespace ElementaryCellularAutomata
             }
         }
 
-        private void DrawHorizontally(int positionY, Cell[] _cells)
+        private void DrawHorizontally(Graphics graphics, int positionY, Cell[] _cells)
         {
-            using Graphics graphics = panelOutcome.CreateGraphics();
             var positionX = 0;
             foreach (Cell cell in _cells)
             {
