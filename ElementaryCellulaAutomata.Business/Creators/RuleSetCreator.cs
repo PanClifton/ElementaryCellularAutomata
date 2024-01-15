@@ -1,11 +1,5 @@
 ﻿using ElementaryCellulaAutomata.Business.Extensions;
 using ElementaryCellulaAutomata.Business.Models;
-using ElementaryCellulaAutomata.Models;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace ElementaryCellulaAutomata.Business.Creators
 {
