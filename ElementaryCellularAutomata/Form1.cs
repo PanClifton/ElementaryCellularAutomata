@@ -1,10 +1,10 @@
-using ElementaryCellulaAutomata.Business.Creators;
-using ElementaryCellulaAutomata.Business.Generator;
-using ElementaryCellulaAutomata.Business.Models;
-using ElementaryCellulaAutomata.Models;
+using ElementaryCellularAutomata.Business.Creators;
+using ElementaryCellularAutomata.Business.Generator;
+using ElementaryCellularAutomata.Business.Models;
+using ElementaryCellularAutomata.Models;
 using System.Drawing;
 
-namespace ElementaryCellulaAutomata
+namespace ElementaryCellularAutomata
 {
     public partial class Form1 : Form
     {

@@ -1,4 +1,4 @@
-﻿namespace ElementaryCellulaAutomata.Business.Extensions
+﻿namespace ElementaryCellularAutomata.Business.Extensions
 {
     internal static class IntegerExtensions
     {

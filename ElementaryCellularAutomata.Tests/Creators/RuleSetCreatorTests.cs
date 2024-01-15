@@ -1,11 +1,11 @@
-﻿using ElementaryCellulaAutomata.Business.Creators;
+﻿using ElementaryCellularAutomata.Business.Creators;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ElementaryCellulaAutomata.Tests.Creators
+namespace ElementaryCellularAutomata.Tests.Creators
 {
     public class RuleSetCreatorTests
     {        

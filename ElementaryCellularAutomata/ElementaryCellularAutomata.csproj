@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ElementaryCellulaAutomata.Business\ElementaryCellulaAutomata.Business.csproj" />
+    <ProjectReference Include="..\ElementaryCellularAutomata.Business\ElementaryCellulaAutomata.Business.csproj" />
   </ItemGroup>
 
 </Project>

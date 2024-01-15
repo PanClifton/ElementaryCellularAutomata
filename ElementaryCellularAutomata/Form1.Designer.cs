@@ -1,6 +1,6 @@
-﻿using ElementaryCellulaAutomata.Business.Models;
+﻿using ElementaryCellularAutomata.Business.Models;
 
-namespace ElementaryCellulaAutomata
+namespace ElementaryCellularAutomata
 {
     partial class Form1
     {

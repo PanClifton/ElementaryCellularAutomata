@@ -1,12 +1,12 @@
 ﻿
 
 
-using ElementaryCellulaAutomata.Business.Creators;
-using ElementaryCellulaAutomata.Business.Generator;
-using ElementaryCellulaAutomata.Models;
+using ElementaryCellularAutomata.Business.Creators;
+using ElementaryCellularAutomata.Business.Generator;
+using ElementaryCellularAutomata.Models;
 using System.Text;
 
-namespace ElementaryCellulaAutomata.Tests.Generator
+namespace ElementaryCellularAutomata.Tests.Generator
 {
     public class GenerationCreatorTests
     {

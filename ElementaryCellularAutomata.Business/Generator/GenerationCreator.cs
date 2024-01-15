@@ -1,7 +1,7 @@
-﻿using ElementaryCellulaAutomata.Business.Models;
-using ElementaryCellulaAutomata.Models;
+﻿using ElementaryCellularAutomata.Business.Models;
+using ElementaryCellularAutomata.Models;
 
-namespace ElementaryCellulaAutomata.Business.Generator
+namespace ElementaryCellularAutomata.Business.Generator
 {
     public class GenerationCreator
     {

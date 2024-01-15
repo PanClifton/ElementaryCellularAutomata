@@ -1,7 +1,7 @@
-﻿using ElementaryCellulaAutomata.Business.Extensions;
+﻿using ElementaryCellularAutomata.Business.Extensions;
 using FluentAssertions;
 
-namespace ElementaryCellulaAutomata.Tests.Extensions
+namespace ElementaryCellularAutomata.Tests.Extensions
 {
     public class IntegerExtensionsTests
     {

@@ -1,7 +1,7 @@
-﻿using ElementaryCellulaAutomata.Business.Extensions;
-using ElementaryCellulaAutomata.Business.Models;
+﻿using ElementaryCellularAutomata.Business.Extensions;
+using ElementaryCellularAutomata.Business.Models;
 
-namespace ElementaryCellulaAutomata.Business.Creators
+namespace ElementaryCellularAutomata.Business.Creators
 {
     public static class RuleSetCreator
     {

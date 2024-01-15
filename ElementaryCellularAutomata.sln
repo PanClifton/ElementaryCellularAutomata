@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.6.33927.249
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ElementaryCellularAutomata", "ElementaryCellulaAutomata\ElementaryCellularAutomata.csproj", "{0E7F2599-C131-44B3-80CB-6B3F1A0C2807}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ElementaryCellularAutomata", "ElementaryCellularAutomata\ElementaryCellularAutomata.csproj", "{7A65851E-5D43-4D99-BADF-AB11F7931E45}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ElementaryCellulaAutomata.Tests", "ElementaryCellulaAutomata.Tests\ElementaryCellulaAutomata.Tests.csproj", "{25495DD7-4D1B-48B8-ACC0-54A1B981FFFF}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ElementaryCellulaAutomata.Business", "ElementaryCellularAutomata.Business\ElementaryCellulaAutomata.Business.csproj", "{61FE15B8-966E-4C93-9DB0-318F5E57CA01}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElementaryCellulaAutomata.Business", "ElementaryCellulaAutomata.Business\ElementaryCellulaAutomata.Business.csproj", "{0E829B91-FAFA-415E-9F29-281B87874107}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ElementaryCellulaAutomata.Tests", "ElementaryCellularAutomata.Tests\ElementaryCellulaAutomata.Tests.csproj", "{C1F31B26-1D88-4127-8A40-1EAA158AF918}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,18 +15,18 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{0E7F2599-C131-44B3-80CB-6B3F1A0C2807}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{0E7F2599-C131-44B3-80CB-6B3F1A0C2807}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{0E7F2599-C131-44B3-80CB-6B3F1A0C2807}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{0E7F2599-C131-44B3-80CB-6B3F1A0C2807}.Release|Any CPU.Build.0 = Release|Any CPU
-		{25495DD7-4D1B-48B8-ACC0-54A1B981FFFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{25495DD7-4D1B-48B8-ACC0-54A1B981FFFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{25495DD7-4D1B-48B8-ACC0-54A1B981FFFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{25495DD7-4D1B-48B8-ACC0-54A1B981FFFF}.Release|Any CPU.Build.0 = Release|Any CPU
-		{0E829B91-FAFA-415E-9F29-281B87874107}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{0E829B91-FAFA-415E-9F29-281B87874107}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{0E829B91-FAFA-415E-9F29-281B87874107}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{0E829B91-FAFA-415E-9F29-281B87874107}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A65851E-5D43-4D99-BADF-AB11F7931E45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A65851E-5D43-4D99-BADF-AB11F7931E45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A65851E-5D43-4D99-BADF-AB11F7931E45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A65851E-5D43-4D99-BADF-AB11F7931E45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61FE15B8-966E-4C93-9DB0-318F5E57CA01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61FE15B8-966E-4C93-9DB0-318F5E57CA01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61FE15B8-966E-4C93-9DB0-318F5E57CA01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61FE15B8-966E-4C93-9DB0-318F5E57CA01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1F31B26-1D88-4127-8A40-1EAA158AF918}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1F31B26-1D88-4127-8A40-1EAA158AF918}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1F31B26-1D88-4127-8A40-1EAA158AF918}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1F31B26-1D88-4127-8A40-1EAA158AF918}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

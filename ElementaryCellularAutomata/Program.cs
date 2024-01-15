@@ -1,4 +1,4 @@
-namespace ElementaryCellulaAutomata
+namespace ElementaryCellularAutomata
 {
     internal static class Program
     {
