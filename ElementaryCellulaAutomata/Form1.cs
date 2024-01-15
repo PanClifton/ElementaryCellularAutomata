@@ -11,8 +11,9 @@ namespace ElementaryCellulaAutomata
         private readonly GenerationCreator _nextGenerationCreator = new();
 
         public Form1()
-        {
+        {            
             InitializeComponent();
+            ClearPanel();
         }
 
         private void btnDraw_Click(object sender, EventArgs e)
@@ -21,6 +22,7 @@ namespace ElementaryCellulaAutomata
             var numberOfGeberaions = int.Parse(tbGenerations.Text);
             var length = int.Parse(tbLenght.Text);
             var ruleNmber = int.Parse(tbRule.Text);
+
             var rulset = RuleSetCreator.CreateRulset(ruleNmber);
             var firstGeneration = GeneratGenarations(rulset, numberOfGeberaions, length);
             Draw(firstGeneration);
@@ -60,7 +62,7 @@ namespace ElementaryCellulaAutomata
             var positionY = 0;
             foreach (var generation in generations)
             {
-                Draw(positionY, generation);
+                DrawHorizontally(positionY, generation);
                 positionY += Cell.Height;
 
                 if (positionY >= panelOutcome.Height)
@@ -70,7 +72,7 @@ namespace ElementaryCellulaAutomata
             }
         }
 
-        private void Draw(int positionY, Cell[] _cells)
+        private void DrawHorizontally(int positionY, Cell[] _cells)
         {
             using Graphics graphics = panelOutcome.CreateGraphics();
             var positionX = 0;
