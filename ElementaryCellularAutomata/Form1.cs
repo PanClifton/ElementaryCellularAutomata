@@ -63,7 +63,7 @@ namespace ElementaryCellularAutomata
             return firstGeneration;
         }
 
-        private void Draw(List<Cell[]> generations)
+        private void Draw(IEnumerable<Cell[]> generations)
         {            
             using Graphics graphics = panelOutcome.CreateGraphics();
             graphics.Draw(generations, maxPositionY: panelOutcome.Height);

@@ -15,7 +15,7 @@ namespace ElementaryCellularAutomata.Extensions
             graphics.FillRectangle(new SolidBrush(Color.White), 0, 0, panel.Width, panel.Height);
         }
 
-        internal static void Draw(this Graphics graphics, List<Cell[]> generations, int maxPositionY)
+        internal static void Draw(this Graphics graphics, IEnumerable<Cell[]> generations, int maxPositionY)
         {
             var positionY = 0;
             foreach (var generation in generations)
