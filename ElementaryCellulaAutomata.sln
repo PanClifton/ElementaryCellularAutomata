@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.6.33927.249
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ElementaryCellulaAutomata", "ElementaryCellulaAutomata\ElementaryCellulaAutomata.csproj", "{0E7F2599-C131-44B3-80CB-6B3F1A0C2807}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ElementaryCellularAutomata", "ElementaryCellulaAutomata\ElementaryCellularAutomata.csproj", "{0E7F2599-C131-44B3-80CB-6B3F1A0C2807}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ElementaryCellulaAutomata.Tests", "ElementaryCellulaAutomata.Tests\ElementaryCellulaAutomata.Tests.csproj", "{25495DD7-4D1B-48B8-ACC0-54A1B981FFFF}"
 EndProject
