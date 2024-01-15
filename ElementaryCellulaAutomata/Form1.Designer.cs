@@ -72,7 +72,7 @@ namespace ElementaryCellulaAutomata
             tbLenght.Name = "tbLenght";
             tbLenght.Size = new Size(100, 23);
             tbLenght.TabIndex = 3;
-            tbLenght.Text = "800";
+            tbLenght.Text = "400";
             // 
             // label1
             // 
@@ -117,7 +117,7 @@ namespace ElementaryCellulaAutomata
             cbFirstGenerationType.Name = "cbFirstGenerationType";
             cbFirstGenerationType.Size = new Size(112, 23);
             cbFirstGenerationType.TabIndex = 8;
-            cbFirstGenerationType.Text = GenerationType.Random.ToString();
+            cbFirstGenerationType.Text = GenerationType.MiddlePoint.ToString();
             // 
             // Form1
             // 
