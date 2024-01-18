@@ -18,20 +18,18 @@ namespace ElementaryCellularAutomata
             panelOutcome.ClearPanel();
         }
 
-        private void btnDraw_Click(object sender, EventArgs e)
+        private async void btnDraw_Click(object sender, EventArgs e)
         {
             panelOutcome.ClearPanel();
+            
             var numberOfGeberaions = int.Parse(tbGenerations.Text);
             var length = int.Parse(tbLenght.Text);
             var ruleNmber = int.Parse(tbRule.Text);
 
-            var rulset = RuleSetCreator.CreateRulset(ruleNmber);
-            var stopper = Stopwatch.StartNew();
+            var rulset = RuleSetCreator.CreateRulset(ruleNmber);            
             var firstGeneration = GeneratGenarations(rulset, numberOfGeberaions, length);
-            stopper.Stop();
-            var stopperTwo = Stopwatch.StartNew();
-            Draw(firstGeneration);
-            stopperTwo.Stop();
+            
+            await Task.Run(() => Draw(firstGeneration));            
         }
 
         private List<Cell[]> GeneratGenarations(RuleSet ruleSet, int numberOFGenerations, int length)
